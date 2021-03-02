@@ -1,0 +1,1 @@
+Please see our documentation: [Snowman Docs](https://hpi-information-systems.github.io/snowman/)
